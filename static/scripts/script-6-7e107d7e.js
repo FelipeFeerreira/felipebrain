@@ -12,7 +12,7 @@ document.addEventListener("nav", (e) => {
     }
   })
 
-  const ul = document.getElementById("list-0")
+  const ul = document.querySelector("ul.explorer-ul")
   if (!ul) return
 
   const end = ul.querySelector(".overflow-end")

@@ -1,70 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
       <title>Felipe Brain</title>
-      <link>https://felipefeerreira.github.io/felipebrain</link>
-      <description>Last 10 notes on Felipe Brain</description>
+      <link>https://felipefeerreira.github.io/felipebrain/</link>
+      <description>Últimas 2 notas em Felipe Brain</description>
+      <language>pt-BR</language>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <atom:link href="https://felipefeerreira.github.io/felipebrain/index.xml" rel="self" type="application/rss+xml" />
+      <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+      <lastBuildDate>Tue, 10 Nov 2026 12:00:00 +0000</lastBuildDate>
       <item>
-    <title>agentes</title>
-    <link>https://felipefeerreira.github.io/felipebrain/40-ia/agentes/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/40-ia/agentes/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>40-ia</title>
-    <link>https://felipefeerreira.github.io/felipebrain/40-ia/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/40-ia/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>ferramentas</title>
-    <link>https://felipefeerreira.github.io/felipebrain/40-ia/ferramentas/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/40-ia/ferramentas/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>agentes</title>
-    <link>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/content/40-ia/agentes/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/content/40-ia/agentes/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>40-ia</title>
-    <link>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/content/40-ia/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/content/40-ia/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>site</title>
-    <link>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>ditador</title>
-    <link>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>90-sistema</title>
-    <link>https://felipefeerreira.github.io/felipebrain/90-sistema/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/90-sistema/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>ferramentas</title>
-    <link>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/content/40-ia/ferramentas/</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/90-sistema/ditador/site/content/40-ia/ferramentas/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
-  </item><item>
-    <title>ia</title>
-    <link>https://felipefeerreira.github.io/felipebrain/tags/ia</link>
-    <guid>https://felipefeerreira.github.io/felipebrain/tags/ia</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 24 Nov 2026 00:30:38 GMT</pubDate>
+    <title>Agentes de código e o arquivo AGENTS.md</title>
+    <link>https://felipefeerreira.github.io/felipebrain/40-ia/agentes/agentes-de-codigo</link>
+    <guid>https://felipefeerreira.github.io/felipebrain/40-ia/agentes/agentes-de-codigo</guid>
+    <description><![CDATA[AGENTS.md é um formato aberto de instruções para agentes: um “README para agentes”, na raiz do projeto, com contexto e regras. ]]></description>
+    <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+    <category>IA</category>
+    <category>Agentes</category>
+    <category>Agents-MD</category>
+    <enclosure url="https://felipefeerreira.github.io/felipebrain/40-ia/agentes/agentes-de-codigo-og-image.webp" length="29086" type="image/webp"/>
   </item>
-    </channel>
+      <item>
+    <title>Obsidian como infraestrutura de IA</title>
+    <link>https://felipefeerreira.github.io/felipebrain/40-ia/ferramentas/obsidian-como-infra-de-ia</link>
+    <guid>https://felipefeerreira.github.io/felipebrain/40-ia/ferramentas/obsidian-como-infra-de-ia</guid>
+    <description><![CDATA[Padrão que se repetiu nas referências de 2026: o vault não é só anotação, é memória e contexto que agentes leem e escrevem. ]]></description>
+    <pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate>
+    <category>IA</category>
+    <category>Obsidian</category>
+    <category>Arquitetura</category>
+    <enclosure url="https://felipefeerreira.github.io/felipebrain/40-ia/ferramentas/obsidian-como-infra-de-ia-og-image.webp" length="26368" type="image/webp"/>
+  </item></channel>
   </rss>

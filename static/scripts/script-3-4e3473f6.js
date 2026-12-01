@@ -2,7 +2,7 @@ var $=Object.hasOwnProperty;function S(u){let e=k(W(u,"index"),!0);return e.leng
 
 
 document.addEventListener("nav", (e) => {
-  const ul = document.getElementById("list-0")
+  const ul = document.querySelector("ul.explorer-ul")
   if (!ul) return
 
   const end = ul.querySelector(".overflow-end")
